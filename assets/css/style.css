@@ -1,0 +1,184 @@
+/* Reset: remove os espaçamentos padrão do navegador. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base visual da página. */
+body {
+  background-color: #000;
+  color: #fff;
+}
+.banner {
+  background-image: url('../images/banner.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 600px;
+  padding: 60px 20px;
+  text-align: center;
+}
+.banner-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.banner .logo {
+  width: min(260px, 100%);
+  aspect-ratio: 1;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner .logo img {
+  max-width: 100%;
+}
+.banner h1 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  background: linear-gradient(180deg, #33a8db, #1472b7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.banner p {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  margin: 16px 0 24px;
+}
+.banner button {
+  color: #33a8db;
+  background-color: transparent;
+  border: 2px solid;
+  border-image: linear-gradient(#33a8db, #1472b7) 1;
+  padding: 16px 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.banner button:hover {
+  background-color: #33a8db;
+  color: #000;
+}
+#course-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 20px;
+  text-align: center;
+}
+
+#course-content h2 {
+  color: #33a8db;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.module {
+  width: min(100%, 530px);
+  padding: 16px;
+  background-color: #252525;
+  border: 1px solid #33a8db;
+  border-radius: 100px;
+}
+
+.module span {
+  color: #33a8db;
+}
+#transform-world {
+  min-height: 360px;
+  background-image: url('../images/woman-code.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  border-block: 1px solid #33a8db;
+  display: flex;
+  align-items: center;
+  padding: 48px 8%;
+}
+
+#transform-world p {
+  max-width: 300px;
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 900;
+  text-transform: lowercase;
+  text-shadow: 3px 2px #33a8db;
+}
+#professional-challenges {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 20px;
+  text-align: center;
+}
+
+#professional-challenges h2 {
+  color: #33a8db;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+#professional-challenges img {
+  display: block;
+  width: min(100%, 650px);
+  height: auto;
+  margin: 32px auto;
+}
+
+#professional-challenges p {
+  line-height: 1.6;
+}
+footer {
+  padding: 48px 20px;
+  text-align: center;
+  border-top: 1px solid #33a8db;
+  background: linear-gradient(180deg, #000, #071c25);
+}
+
+footer .dio-logo {
+  width: min(100%, 300px);
+  margin-bottom: 16px;
+}
+
+footer a {
+  color: #33a8db;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  .banner {
+    min-height: auto;
+    padding: 48px 16px;
+  }
+
+  .banner button {
+    max-width: 100%;
+  }
+
+  #transform-world {
+    background-attachment: scroll;
+    padding: 40px 20px;
+  }
+}
